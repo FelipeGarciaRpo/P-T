@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import './Landing.css';
+import './landing.css';
 import SpiderModel from "../../components/spiderman/spiderman"
 import { useMarvelCharacters } from '../../hooks/useMarvelCharacters';
 

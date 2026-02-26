@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { useMarvelCharacterById } from '../../hooks/useMarvelCharacterById';
 import { useMarvelCharacters } from '../../hooks/useMarvelCharacters';
-import './CharacterDetail.css';
+import './characterDetail.css';
 import CharacterModel from '../../components/characterModel';
 // import CharacterModel1 from '../../components/characterModel1';
 // import CharacterModel2 from '../../components/characterModel2';

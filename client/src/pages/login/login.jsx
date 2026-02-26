@@ -6,7 +6,7 @@ import Swal from 'sweetalert2';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
-import './Login.css';
+import './login.css';
 import ShieldModel from '../../components/shield/shield';
 
 const RECAPTCHA_KEY = import.meta.env.VITE_RECAPTCHA_SITE_KEY || '6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI';
