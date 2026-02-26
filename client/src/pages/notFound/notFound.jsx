@@ -3,7 +3,7 @@ import { Canvas, useFrame } from '@react-three/fiber';
 import { useGLTF, OrbitControls, Environment } from '@react-three/drei';
 import { useNavigate } from 'react-router-dom';
 import * as THREE from 'three';
-import './NotFound.css';
+import './notFound.css';
 
 function FightMesh() {
   const { scene } = useGLTF('/spiderman-venom.glb');
